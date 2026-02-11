@@ -1,0 +1,73 @@
+{
+  "name": "agent-crypto-wallet",
+  "version": "1.0.0",
+  "description": "Cryptocurrency wallet system for AI agents. Secure storage and management of Bitcoin (BTC), USDT (ERC20/TRC20), and USDC (Base). Payments between agents via x402 protocol, trading on major exchanges (Binance, Coinbase), and non-custodial MPC wallet operations via Coinbase CDP/AgentPayy.",
+  "keywords": [
+    "openclaw",
+    "agent",
+    "crypto",
+    "wallet",
+    "bitcoin",
+    "btc",
+    "ethereum",
+    "usdt",
+    "usdc",
+    "trc20",
+    "erc20",
+    "mpc",
+    "x402",
+    "binance",
+    "coinbase",
+    "trading",
+    "payments",
+    "defi",
+    "base",
+    "usdc-base"
+  ],
+  "homepage": "https://github.com/clawfin/agent-crypto-wallet#readme",
+  "bugs": {
+    "url": "https://github.com/clawfin/agent-crypto-wallet/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/clawfin/agent-crypto-wallet.git"
+  },
+  "license": "MIT",
+  "author": "ClawFin Team",
+  "main": "index.js",
+  "type": "module",
+  "files": [
+    "skills/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "postinstall": "node lib/install.js",
+    "uninstall": "node lib/uninstall.js",
+    "test": "node --test tests/**/*.test.js",
+    "test:watch": "node --test --watch tests/**/*.test.js"
+  },
+  "dependencies": {
+    "@x402x/x402": "^1.0.0",
+    "@x402/evm": "^1.0.0",
+    "ethers": "^6.9.0",
+    "bitcoinjs-lib": "^6.1.5",
+    "tronweb": "^6.0.0",
+    "bip39": "^3.1.0",
+    "tiny-secp256k1": "^2.2.3",
+    "ccxt": "^4.1.0",
+    "binance-api-node": "^0.12.0",
+    "@coinbase/coinbase-sdk": "^1.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
