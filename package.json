@@ -24,13 +24,13 @@
     "base",
     "usdc-base"
   ],
-  "homepage": "https://github.com/clawfin/agent-crypto-wallet#readme",
+  "homepage": "https://github.com/dufu2000/agent-crypto-wallet#readme",
   "bugs": {
-    "url": "https://github.com/clawfin/agent-crypto-wallet/issues"
+    "url": "https://github.com/dufu2000/agent-crypto-wallet/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/clawfin/agent-crypto-wallet.git"
+    "url": "https://github.com/dufu2000/agent-crypto-wallet.git"
   },
   "license": "MIT",
   "author": "ClawFin Team",
